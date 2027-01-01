@@ -1,7 +1,7 @@
 {
   "price": 20.585,
   "source": "yahoo:lastClose 31.12",
-  "updated_at": "2027-01-01T07:41:48+00:00",
+  "updated_at": "2027-01-01T16:06:51+00:00",
   "stale": false,
-  "previous_price": 20.3
+  "previous_price": 20.585
 }
